@@ -1,0 +1,4 @@
+SELECT last_name,
+       CEIL(MONTHS_BETWEEN(SYSDATE, hire_date)) AS MONTHS_WORKED
+FROM employees
+ORDER BY MONTHS_WORKED;
